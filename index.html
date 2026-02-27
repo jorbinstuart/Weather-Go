@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Task Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="blue-strip">
+    <div class="box-area blue-strip-row">
+      <div class="left-stuff">
+        <span>📞 +91 23849837492</span>
+        <span>✉️ umm@gmail.com</span>
+        <span>📍 Chennai, 600107</span>
+      </div>
+      <div class="right-stuff">
+        <a href="#">in</a>
+        <a href="#">x</a>
+        <a href="#">f</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="top-part">
+    <div class="box-area row-line">
+      <div class="name-text">WeatherGo</div>
+
+      <nav class="link-list">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#tasks">TASKS</a>
+      </nav>
+
+      <div class="right-box">
+        <div class="weather-pill">
+          <span>Chennai:</span>
+          <span id="tempValue">--°C</span>
+        </div>
+        <button id="openModalBtn">+ Add Task</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="purple-area" id="home">
+    <div class="box-area">
+      <div class="center-text">
+        <h1>your<span>TaskManager </span></h1>
+        <p class="sub"></p>
+        <button id="heroAddBtn">Create Task</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="work-area" id="tasks">
+    <div class="box-area">
+      <h2>Task Manager</h2>
+
+      <div class="top-controls">
+        <input type="text" id="searchInput" placeholder="Search tasks..." />
+
+        <select id="priorityFilter">
+          <option value="all">All Priority</option>
+          <option value="High">High</option>
+          <option value="Med">Med</option>
+          <option value="Low">Low</option>
+        </select>
+
+        <label class="check-line">
+          <input type="checkbox" id="urgentOnly" />
+          Urgent only
+        </label>
+      </div>
+
+      <div class="task-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Priority</th>
+              <th>Urgent</th>
+              <th>Description</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="taskTbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <div class="popup-bg" id="modalOverlay" hidden>
+    <section class="popup-box">
+      <div class="popup-top">
+        <h3 id="modalTitle">Add Task</h3>
+        <button id="closeModalBtn">X</button>
+      </div>
+
+      <form id="taskForm">
+        <input type="hidden" id="editIndex" value="" />
+
+        <label>Task Name</label>
+        <input type="text" id="taskName" required />
+
+        <label>Priority</label>
+        <select id="priority">
+          <option value="High">High</option>
+          <option value="Med" selected>Med</option>
+          <option value="Low">Low</option>
+        </select>
+
+        <label>Description</label>
+        <textarea id="description"></textarea>
+
+        <label class="check-line">
+          <input type="checkbox" id="urgent" />
+          Mark as Urgent
+        </label>
+
+        <div class="form-row">
+          <button type="button" id="cancelBtn">Cancel</button>
+          <button type="submit">Save</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <footer class="bottom-bar">
+    <div>Session Time: <span id="sessionTime">00:00</span></div>
+    <div id="liveClock">--:--:--</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

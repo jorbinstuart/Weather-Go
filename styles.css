@@ -1,0 +1,222 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1b3a;
+  color: white;
+}
+.box-area {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+.blue-strip {
+  background: #3aa7d8;
+  padding: 8px 0;
+  font-size: 13px;
+}
+.blue-strip-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.left-stuff span {
+  margin-right: 12px;
+}
+.right-stuff a {
+  color: white;
+  margin-left: 10px;
+  text-decoration: none;
+}
+.top-part {
+  padding: 15px 0;
+}
+.row-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.name-text {
+  font-weight: bold;
+  font-size: 20px;
+}
+.link-list a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 13px;
+}
+.right-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.weather-pill {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 10px;
+  border-radius: 20px;
+}
+.right-box button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 20px;
+  background: #3aa7d8;
+  color: white;
+  cursor: pointer;
+}
+.purple-area {
+  background: #4c62ff;
+  padding: 80px 0;
+  text-align: center;
+}
+.purple-area h1 {
+  font-size: 50px;
+  margin: 5px 0;
+}
+.purple-area h1 span {
+  font-weight: 900;
+}
+.center-text {
+  max-width: 600px;
+  margin: 10px auto;
+}
+.purple-area button {
+  padding: 10px 15px;
+  border: none;
+  background: white;
+  color: #4c62ff;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.second-part {
+  background: #0b1b3a;
+  padding: 40px 0;
+}
+.second-row {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.grey-box {
+  width: 300px;
+  height: 180px;
+  background: #ddd;
+  border-radius: 10px;
+}
+.second-text {
+  flex: 1;
+  color: #ddd;
+}
+.work-area {
+  padding: 40px 0;
+  background: #07152e;
+}
+.top-controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+.top-controls input,
+.top-controls select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+.check-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.task-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 10px;
+  position: relative;
+  min-height: 200px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+}
+td button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.edit-btn {
+  background: #3aa7d8;
+  color: white;
+}
+.delete-btn {
+  background: #ff4d6d;
+  color: white;
+}
+.popup-bg {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+}
+.popup-bg[hidden] {
+  display: none;
+}
+.popup-box {
+  background: #0b1b3a;
+  padding: 15px;
+  width: 320px;
+  border-radius: 10px;
+}
+.popup-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.popup-top button {
+  background: red;
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+form input,
+form select,
+form textarea {
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+}
+.form-row {
+  display: flex;
+  justify-content: space-between;
+}
+.form-row button {
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #07152e;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+}
